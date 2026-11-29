@@ -3239,6 +3239,9 @@ button,
 .about-hero .profile-card .profile-card__info {
   border-bottom-right-radius: 0;
 }
+.about-hero .profile-card .profile-card__info h2 {
+  color: #e8e7d0;
+}
 
 /* INTRO PANEL */
 .about-hero .about-intro {
