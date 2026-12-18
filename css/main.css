@@ -1983,7 +1983,7 @@ button,
 ========================================= */
 .work-intro {
   max-width: 1000px;
-  padding: 95px 0 115px;
+  margin: 95px 0 200px -10px;
 }
 .work-intro h1 {
   margin-top: 24px;
