@@ -52,7 +52,7 @@
   .profile-card__info {
     border-bottom-right-radius: 0;
 
-    h2{
+    h2 {
       color: #e8e7d0;
     }
   }
@@ -469,7 +469,7 @@
   grid-template-columns: 100px 28px minmax(0, 1fr);
   align-items: start;
   gap: 22px;
-  padding: .5rem;
+  padding: 0.5rem;
   min-width: 0;
   background: transparent;
   border: 0;
@@ -883,6 +883,7 @@
 @media (max-width: 1600px) and (min-width: 1101px) {
   .about-hero {
     max-width: 1200px;
+    margin-top: -60px;
 
     grid-template-columns:
       minmax(300px, 0.82fr)

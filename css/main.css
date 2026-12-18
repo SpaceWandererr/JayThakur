@@ -3912,6 +3912,7 @@ button,
 @media (max-width: 1600px) and (min-width: 1101px) {
   .about-hero {
     max-width: 1200px;
+    margin-top: -60px;
     grid-template-columns: minmax(300px, 0.82fr) minmax(0, 1.18fr);
   }
   .about-hero .profile-card,
@@ -4564,7 +4565,7 @@ button,
 
 .skills-hero {
   max-width: 1050px;
-  margin: 65px auto 95px;
+  margin: 160px 0 200px 50px;
 }
 .skills-hero__eyebrow {
   display: flex;
